@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Tela de Login/Cadastro -->
+  <div id="login">
+    <h1>🎮 Quiz Game</h1>
+    <input type="text" id="nome" placeholder="Digite seu nome">
+    <button onclick="entrar()">Entrar</button>
+  </div>
+
+  <!-- Menu Principal -->
+  <div id="menu" class="hidden">
+    <h2>Bem-vindesx, <span id="usuario"></span>!</h2>
+    <button onclick="mostrarRegras()">Como Jogar</button>
+    <button onclick="iniciarJogo()">Iniciar Quiz</button>
+    <button onclick="gerarLink()">Gerar Link de Convite</button>
+    <p id="linkConvite"></p>
+    <h3>Ranking de Acertos</h3>
+    <ul id="ranking"></ul>
+  </div>
+
+  <!-- Tela de Regras -->
+  <div id="regras" class="hidden">
+    <h2>Como Jogar</h2>
+    <p>mal sorte</p>
+    <button onclick="voltarMenu()">Voltar</button>
+  </div>
+
+  <!-- Tela de Quiz -->
+  <div id="quiz" class="hidden">
+    <h2>Quiz</h2>
+    <p id="perguntaTexto"></p>
+    <div id="opcoes"></div>
+    <p id="explicacao" class="hidden"></p>
+    <button onclick="proximaPergunta()">Próxima</button>
+    <p>Pontos: <span id="pontos">0</span></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
